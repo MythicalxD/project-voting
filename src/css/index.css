@@ -1,0 +1,154 @@
+/* ===== Global ===== */
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(13, 32, 70, 0.9), rgba(3, 3, 3, 0.95)),
+              url('../assets/eth5.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+}
+
+/* ===== Container ===== */
+.container {
+  width: 85%;
+  max-width: 950px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 45px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+.container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.55);
+}
+
+/* ===== Typography ===== */
+h1 {
+  font-size: 36px;
+  color: #eaf6ff;
+  font-weight: 700;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+h2 {
+  font-size: 26px;
+  color: #dce9ff;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+h3, p {
+  color: #e4e4e4;
+  margin: 0;
+}
+
+/* ===== Table ===== */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.table thead {
+  background: linear-gradient(135deg, #1ca28c, #15796a);
+}
+
+.table th {
+  font-size: 18px;
+  color: #ffffff;
+  padding: 14px 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table td {
+  font-size: 16px;
+  color: #f2f2f2;
+  padding: 12px 10px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background 0.3s ease;
+}
+
+.table tr:hover td {
+  background-color: rgba(25, 138, 123, 0.3);
+}
+
+/* ===== Vote Button ===== */
+#voteButton {
+  width: 45%;
+  padding: 14px;
+  background: linear-gradient(135deg, #1ca28c, #15796a);
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  letter-spacing: 0.5px;
+}
+
+#voteButton:hover {
+  background: linear-gradient(135deg, #22c2a5, #168c7b);
+  box-shadow: 0 6px 20px rgba(25, 138, 123, 0.4);
+  transform: translateY(-1px);
+}
+
+#voteButton:active {
+  transform: translateY(2px);
+}
+
+/* ===== Account Info ===== */
+#accountAddress {
+  margin-top: 25px;
+  font-size: 18px;
+  color: #dce9ff;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  #voteButton {
+    width: 80%;
+    font-size: 16px;
+  }
+
+  .table th,
+  .table td {
+    font-size: 14px;
+    padding: 10px 5px;
+  }
+}

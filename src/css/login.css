@@ -1,0 +1,142 @@
+/* ===== Global ===== */
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #081c3a, #020c1a);
+  background-image: url('../assets/eth5.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #ffffff;
+}
+
+/* ===== Header ===== */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.6px;
+}
+
+/* ===== Login Box ===== */
+.login-box {
+  width: 350px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 40px 35px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.login-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6);
+}
+
+.login-box h2 {
+  margin-bottom: 25px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* ===== Form Fields ===== */
+.form-group {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  color: #dce9ff;
+  margin-bottom: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  color: #000;
+  outline: none;
+  transition: box-shadow 0.3s ease;
+}
+
+input:focus {
+  box-shadow: 0 0 0 3px #1ca28c70;
+}
+
+/* ===== Button ===== */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  background: linear-gradient(135deg, #1ca28c, #15796a);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #22c2a5, #168c7b);
+  box-shadow: 0 4px 15px rgba(25, 138, 123, 0.4);
+  transform: translateY(-1px);
+}
+
+/* ===== Footer ===== */
+footer {
+  margin-top: 35px;
+  text-align: center;
+  color: #d0d6e0;
+  font-size: 13px;
+  line-height: 1.6em;
+}
+
+footer span {
+  color: #22c2a5;
+  font-weight: 600;
+}
+
+footer .tech {
+  color: #b3bfd3;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .login-box {
+    width: 85%;
+    padding: 30px 25px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+}
+

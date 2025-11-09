@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login | Decentralized Voting</title>
+    <link rel="stylesheet" href="../css/login.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1>Decentralized Voting Using Ethereum Blockchain</h1>
+    </header>
+
+    <div class="login-box">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="voter-id">Voter ID</label>
+          <input
+            type="text"
+            id="voter-id"
+            name="voter-id"
+            placeholder="Enter your Voter ID"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            required
+          />
+        </div>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+
+    <hr
+      style="margin-top: 30px; margin-bottom: 20px; border: 0.5px solid #44afa1"
+    />
+    <button id="viewResultsButton" class="btn btn-secondary">
+      <b>View Results</b>
+    </button>
+
+    <footer>
+      <p>Made by <span>Abhijay Tiwari</span></p>
+      <p>Version 1.0.0 • Build: Nov 2025</p>
+      <p class="tech">
+        Technologies: HTML5 • CSS3 • JavaScript • FastAPI • MySQL • Ethereum
+      </p>
+    </footer>
+
+    <script src="../js/login.js" type="module"></script>
+  </body>
+</html>
